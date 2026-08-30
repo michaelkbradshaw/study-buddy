@@ -13,4 +13,4 @@ def score_answer(given, expected):
 
 def add_streak_bonus(score, streak):
     """Reward consecutive correct answers on top of the base score."""
-    return score + (streak * BONUS_PER_STREAK)
+    return score * streak
