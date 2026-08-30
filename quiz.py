@@ -37,8 +37,12 @@ def main():
         total = total + points
 
     total = add_streak_bonus(total, streak)
+
     print()
-    print("Final score: " + str(total))
+    print("-" * 40)
+    print("Questions asked: " + str(len(QUESTIONS)))
+    print("Ending streak:   " + str(streak))
+    print("Final score:     " + str(total))
 
 
 if __name__ == "__main__":
